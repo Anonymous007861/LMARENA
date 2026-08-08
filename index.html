@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Il mio percorso PCTO · Elaborato di Maturità</title>
+  <meta name="description" content="Elaborato di maturità — Liceo Scientifico: le attività di PCTO, le competenze sviluppate e la crescita personale." />
+
+  <!-- Font: Sora (titoli) + Inter (testo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Barra di avanzamento lettura -->
+  <div class="reading-bar" aria-hidden="true"><span id="readingBar"></span></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner" aria-label="Navigazione principale">
+      <a href="#home" class="brand" aria-label="Torna all'inizio">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">PCTO<span class="brand-sub">· il mio percorso</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#chi-sono" class="nav-link">Chi sono</a></li>
+        <li><a href="#esperienze" class="nav-link">Esperienze</a></li>
+        <li><a href="#competenze" class="nav-link">Competenze</a></li>
+        <li><a href="#impatto" class="nav-link">Impatto</a></li>
+        <li><a href="#interdisciplinare" class="nav-link">Interdisciplinare</a></li>
+        <li><a href="#conclusione" class="nav-link">Conclusione</a></li>
+      </ul>
+
+      <button class="nav-burger" id="navBurger" aria-label="Apri menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============ HERO / HOME ============ -->
+  <section class="hero" id="home">
+    <!-- blob fluttuanti -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+    <div class="blob blob-4" aria-hidden="true"></div>
+
+    <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-text" data-parallax="0.06">
+        <!-- TODO: sostituisci con il tuo nome -->
+        <p class="hero-eyebrow reveal">Percorsi per le Competenze Trasversali e l'Orientamento</p>
+        <h1 class="hero-title reveal">
+          Oltre il <span class="grad-text">banco</span>,<br />
+          verso il <span class="grad-text">futuro</span>.
+        </h1>
+        <p class="hero-sub reveal">
+          Il racconto del mio percorso di PCTO: quattro esperienze, una crescita.
+          Tra laboratori di robotica, stage in azienda e nuove consapevolezze,
+          ho scoperto che la scuola non finisce tra i banchi.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#esperienze" class="btn btn-primary">Scopri le esperienze
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#chi-sono" class="btn btn-ghost">Chi sono</a>
+        </div>
+
+        <ul class="hero-badges reveal">
+          <li><span class="badge">🎓 Liceo Scientifico</span></li>
+          <li><span class="badge">🧭 Esame di Maturità 2026</span></li>
+          <li><span class="badge">✦ 4 esperienze · 120+ ore</span></li>
+        </ul>
+      </div>
+
+      <!-- Visual hero: card in vetro con immagine -->
+      <div class="hero-visual reveal" id="heroVisual" data-parallax="-0.05">
+        <div class="glass-card hero-card">
+          <img src="images/hero.jpg" alt="Illustrazione pastello: un percorso luminoso tra scuola e mondo del lavoro" class="hero-img" />
+          <div class="hero-card-overlay">
+            <p class="hero-card-title">Dal laboratorio<br/>al mondo reale</p>
+            <p class="hero-card-sub">un percorso di crescita, passo dopo passo</p>
+          </div>
+        </div>
+
+        <!-- chip fluttuanti -->
+        <div class="float-chip chip-1 glass-card" aria-hidden="true">💻 Coding</div>
+        <div class="float-chip chip-2 glass-card" aria-hidden="true">🤝 Teamwork</div>
+        <div class="float-chip chip-3 glass-card" aria-hidden="true">🧪 Laboratorio</div>
+        <div class="float-chip chip-4 glass-card" aria-hidden="true">🚀 Crescita</div>
+      </div>
+    </div>
+
+    <a href="#chi-sono" class="scroll-hint" aria-label="Scorri verso il basso">
+      <span class="mouse" aria-hidden="true"><span class="wheel"></span></span>
+      <span class="scroll-hint-text">scorri</span>
+    </a>
+  </section>
+
+  <!-- ============ CHI SONO ============ -->
+  <section class="section" id="chi-sono">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Chi sono</p>
+        <h2 class="section-title">Uno studente, <span class="grad-text">tante curiosità</span></h2>
+        <p class="section-lead">Prima del PCTO sapevo poco del mondo fuori dalla scuola: queste esperienze mi hanno aperto una finestra sul futuro.</p>
+      </div>
+
+      <div class="split">
+        <div class="split-media reveal" data-parallax="-0.04">
+          <div class="glass-card img-frame">
+            <img src="images/chi-sono.jpg" alt="Illustrazione pastello di uno studente che studia alla scrivania" />
+            <div class="img-caption">«Lo studio, il mio punto di partenza»</div>
+          </div>
+        </div>
+
+        <div class="split-body">
+          <div class="glass-card panel reveal">
+            <h3>La mia presentazione</h3>
+            <p>
+              Sono uno studente del <strong>Liceo Scientifico</strong> e ho sempre avuto una passione
+              per la matematica, le scienze e la tecnologia. Prima di iniziare i Percorsi per le
+              Competenze Trasversali e l'Orientamento, la mia idea di "sapere" era legata quasi
+              esclusivamente ai libri di testo: sapevo risolvere un'equazione, ma non come si lavora
+              in un team di progetto; sapevo scrivere un tema, ma non come si presenta un'idea a un committente.
+            </p>
+            <p>
+              Il PCTO è stato per me l'occasione di <strong>mettere alla prova le conoscenze scolastiche
+              in contesti reali</strong> e di scoprire competenze che non si studiano sui libri.
+            </p>
+          </div>
+
+          <div class="panel-grid">
+            <div class="glass-card panel reveal">
+              <h4>🧩 Competenze iniziali</h4>
+              <ul class="tick-list">
+                <li>Buona base di matematica e fisica</li>
+                <li>Uso quotidiano del computer</li>
+                <li>Curiosità per la tecnologia</li>
+                <li>Inglese scolastico (livello B1)</li>
+              </ul>
+            </div>
+            <div class="glass-card panel reveal">
+              <h4>💭 Aspettative iniziali</h4>
+              <ul class="tick-list">
+                <li>Capire come funziona un ambiente di lavoro</li>
+                <li>Imparare strumenti nuovi e concreti</li>
+                <li>Superare la timidezza nel parlare in pubblico</li>
+                <li>Scoprire possibili percorsi universitari</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ESPERIENZE (TIMELINE) ============ -->
+  <section class="section section-tint" id="esperienze">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Le esperienze</p>
+        <h2 class="section-title">Quattro tappe, <span class="grad-text">un percorso</span></h2>
+        <p class="section-lead">Dalla terza alla quinta superiore, ogni esperienza mi ha lasciato qualcosa: clicca su "approfondisci" per i dettagli.</p>
+      </div>
+
+      <div class="timeline">
+
+        <!-- ESPERIENZA 1 -->
+        <article class="tl-item reveal">
+          <div class="tl-marker" aria-hidden="true"><span>1</span></div>
+          <div class="tl-card glass-card">
+            <div class="tl-head">
+              <span class="tl-period">III anno · 2023/24</span>
+              <h3>Laboratorio di orientamento e soft skills</h3>
+              <span class="tl-tag">Orientamento</span>
+            </div>
+            <p>
+              Un percorso in classe con tutor esperti per <strong>conoscere meglio sé stessi</strong>:
+              attitudini, interessi e punti di forza. Abbiamo analizzato i possibili percorsi
+              post-diploma e imparato a costruire un curriculum e a sostenere un colloquio.
+            </p>
+            <div class="tl-chips">
+              <span class="chip">Test attitudinali</span>
+              <span class="chip">Curriculum</span>
+              <span class="chip">Simulazione colloquio</span>
+            </div>
+            <details class="tl-details">
+              <summary>Approfondisci</summary>
+              <div class="tl-details-body">
+                <h5>Compiti svolti</h5>
+                <ul class="tick-list">
+                  <li>Questionari di autovalutazione e test attitudinali</li>
+                  <li>Stesura del primo curriculum in formato europeo</li>
+                  <li>Esercitazioni di public speaking e role-play di colloquio</li>
+                </ul>
+                <h5>Difficoltà incontrate</h5>
+                <p>Parlare di me davanti agli altri non era semplice: all'inizio mi limitavo a risposte brevi, poi ho imparato a raccontare le mie esperienze con sicurezza.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- ESPERIENZA 2 -->
+        <article class="tl-item reveal">
+          <div class="tl-marker" aria-hidden="true"><span>2</span></div>
+          <div class="tl-card glass-card">
+            <div class="tl-head">
+              <span class="tl-period">IV anno · 2024/25</span>
+              <h3>Laboratorio di robotica e coding</h3>
+              <span class="tl-tag">Tecnologia</span>
+            </div>
+            <p>
+              In gruppo abbiamo progettato e programmato piccoli robot con sensori di distanza
+              e luce. Il progetto finale — un robot "esploratore" che evita gli ostacoli —
+              è stato presentato alle famiglie durante l'open day della scuola.
+            </p>
+            <div class="tl-chips">
+              <span class="chip">Python</span>
+              <span class="chip">Arduino</span>
+              <span class="chip">Sensori</span>
+              <span class="chip">Lavoro di squadra</span>
+            </div>
+            <details class="tl-details">
+              <summary>Approfondisci</summary>
+              <div class="tl-details-body">
+                <h5>Compiti svolti</h5>
+                <ul class="tick-list">
+                  <li>Scrittura e debug del codice per il controllo dei motori</li>
+                  <li>Cablaggio dei sensori e lettura delle misure</li>
+                  <li>Divisione dei ruoli e coordinamento del gruppo</li>
+                  <li>Presentazione del progetto all'open day</li>
+                </ul>
+                <h5>Strumenti utilizzati</h5>
+                <p>Python, IDE Arduino, schede Micro:bit, breadboard, sensori a ultrasuoni, motori DC.</p>
+                <h5>Difficoltà incontrate</h5>
+                <p>Il robot non seguiva la traiettoria prevista: abbiamo scoperto che il problema era un sensore mal calibrato. Serve metodo: misurare, ipotizzare, verificare — proprio come nel metodo scientifico.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- ESPERIENZA 3 -->
+        <article class="tl-item reveal">
+          <div class="tl-marker" aria-hidden="true"><span>3</span></div>
+          <div class="tl-card glass-card">
+            <div class="tl-head">
+              <span class="tl-period">Estate 2025</span>
+              <h3>Stage in azienda: digitalizzazione e ufficio</h3>
+              <span class="tl-tag">Mondo del lavoro</span>
+            </div>
+            <p>
+              Tre settimane in una piccola azienda locale, dove ho affiancato lo staff
+              amministrativo: digitalizzazione di documenti, organizzazione di dati in fogli
+              di calcolo e supporto alla gestione delle pratiche. Il primo vero contatto
+              con ritmi, regole e relazioni del mondo del lavoro.
+            </p>
+            <div class="tl-chips">
+              <span class="chip">Excel / Sheets</span>
+              <span class="chip">Gestionale</span>
+              <span class="chip">Archiviazione</span>
+            </div>
+            <details class="tl-details">
+              <summary>Approfondisci</summary>
+              <div class="tl-details-body">
+                <h5>Compiti svolti</h5>
+                <ul class="tick-list">
+                  <li>Scannerizzazione e archiviazione di documenti cartacei</li>
+                  <li>Inserimento e controllo dati in fogli di calcolo</li>
+                  <li>Redazione di report semplici con formule e grafici</li>
+                  <li>Supporto alla segreteria e gestione delle comunicazioni</li>
+                </ul>
+                <h5>Difficoltà incontrate</h5>
+                <p>La terminologia amministrativa era nuova e i ritmi più serrati di quelli scolastici. Ho imparato a chiedere aiuto al momento giusto e a verificare due volte ogni lavoro consegnato.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- ESPERIENZA 4 -->
+        <article class="tl-item reveal">
+          <div class="tl-marker" aria-hidden="true"><span>4</span></div>
+          <div class="tl-card glass-card">
+            <div class="tl-head">
+              <span class="tl-period">V anno · 2025/26</span>
+              <h3>Peer tutoring: aiutare i più piccoli</h3>
+              <span class="tl-tag">Cittadinanza</span>
+            </div>
+            <p>
+              Ho seguito per alcuni mesi studenti del biennio nel recupero di matematica,
+              organizzando piccoli gruppi di studio. Un'esperienza che ribalta il punto di
+              vista: per spiegare bene un concetto bisogna prima capirlo davvero.
+            </p>
+            <div class="tl-chips">
+              <span class="chip">Matematica</span>
+              <span class="chip">Didattica</span>
+              <span class="chip">Empatia</span>
+            </div>
+            <details class="tl-details">
+              <summary>Approfondisci</summary>
+              <div class="tl-details-body">
+                <h5>Compiti svolti</h5>
+                <ul class="tick-list">
+                  <li>Preparazione di esercizi e schemi su misura per ciascuno</li>
+                  <li>Conduzione di sessioni di studio in piccoli gruppi</li>
+                  <li>Verifica dei progressi e feedback ai docenti</li>
+                </ul>
+                <h5>Difficoltà incontrate</h5>
+                <p>Non basta sapere la matematica: serve pazienza e la capacità di cambiare spiegazione se l'altro non capisce. Ho capito quanto sia difficile — e importante — il lavoro di un insegnante.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Key takeaways (contatori animati) -->
+      <div class="stats reveal">
+        <div class="glass-card stat">
+          <span class="stat-num" data-count="4">0</span>
+          <span class="stat-label">esperienze</span>
+        </div>
+        <div class="glass-card stat">
+          <span class="stat-num" data-count="120">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">ore di attività</span>
+        </div>
+        <div class="glass-card stat">
+          <span class="stat-num" data-count="15">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">competenze sviluppate</span>
+        </div>
+        <div class="glass-card stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">anni di percorso</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMPETENZE ============ -->
+  <section class="section" id="competenze">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Competenze</p>
+        <h2 class="section-title">Cosa ho <span class="grad-text">imparato a fare</span></h2>
+        <p class="section-lead">Competenze tecniche e trasversali: le prime si misurano, le seconde si sentono. Entrambe mi accompagneranno all'università.</p>
+      </div>
+
+      <div class="competenze-grid">
+        <!-- Hard skills -->
+        <div class="glass-card panel reveal">
+          <h3 class="panel-title">⚙️ Hard skills <span class="panel-sub">competenze tecniche</span></h3>
+          <div class="skill">
+            <div class="skill-row"><span>Strumenti digitali e suite per ufficio</span><span class="skill-val" data-target="85">0%</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="85" style="--bar:#8f7bf7"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>Presentazioni e comunicazione visiva</span><span class="skill-val" data-target="90">0%</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="90" style="--bar:#6f9df5"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>Analisi e organizzazione dei dati</span><span class="skill-val" data-target="75">0%</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="75" style="--bar:#f28fb0"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>Programmazione base (Python)</span><span class="skill-val" data-target="70">0%</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="70" style="--bar:#6fc7b0"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-row"><span>Robotica e sensori (Arduino)</span><span class="skill-val" data-target="60">0%</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="60" style="--bar:#f6b88c"></span></div>
+          </div>
+        </div>
+
+        <!-- Soft skills -->
+        <div class="glass-card panel reveal">
+          <h3 class="panel-title">🧠 Soft skills <span class="panel-sub">competenze trasversali</span></h3>
+
+          <div class="soft-skill">
+            <div class="soft-head">
+              <span class="soft-icon" aria-hidden="true">🤝</span>
+              <div><p class="soft-name">Teamwork</p><p class="soft-desc">Lavorare con gli altri, ascoltare e trovare accordi</p></div>
+            </div>
+            <div class="dots" data-level="5" aria-label="Livello 5 su 5"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="soft-skill">
+            <div class="soft-head">
+              <span class="soft-icon" aria-hidden="true">🧭</span>
+              <div><p class="soft-name">Problem solving</p><p class="soft-desc">Analizzare i problemi e provare soluzioni con metodo</p></div>
+            </div>
+            <div class="dots" data-level="5" aria-label="Livello 5 su 5"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="soft-skill">
+            <div class="soft-head">
+              <span class="soft-icon" aria-hidden="true">💬</span>
+              <div><p class="soft-name">Comunicazione</p><p class="soft-desc">Esporre idee in modo chiaro, davanti a persone diverse</p></div>
+            </div>
+            <div class="dots" data-level="4" aria-label="Livello 4 su 5"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="soft-skill">
+            <div class="soft-head">
+              <span class="soft-icon" aria-hidden="true">⏳</span>
+              <div><p class="soft-name">Autonomia e gestione del tempo</p><p class="soft-desc">Organizzare il lavoro e rispettare le scadenze</p></div>
+            </div>
+            <div class="dots" data-level="4" aria-label="Livello 4 su 5"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="soft-skill">
+            <div class="soft-head">
+              <span class="soft-icon" aria-hidden="true">🌱</span>
+              <div><p class="soft-name">Adattabilità</p><p class="soft-desc">Affrontare contesti nuovi e cambiare approccio</p></div>
+            </div>
+            <div class="dots" data-level="4" aria-label="Livello 4 su 5"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collegamenti con le materie -->
+      <div class="glass-card panel subjects-panel reveal">
+        <h3 class="panel-title">🔗 Il legame con le materie scolastiche</h3>
+        <p class="panel-text">Ogni competenza acquisita nei PCTO ha radici (e ricadute) in una o più materie del liceo scientifico:</p>
+        <div class="subject-map">
+          <div class="subject-link"><span class="subject-ico" aria-hidden="true">∑</span><p><strong>Matematica</strong><br/>statistica e algoritmi</p></div>
+          <div class="subject-link"><span class="subject-ico" aria-hidden="true">⚛</span><p><strong>Fisica</strong><br/>misure e sensori</p></div>
+          <div class="subject-link"><span class="subject-ico" aria-hidden="true">⌨</span><p><strong>Informatica</strong><br/>pensiero computazionale</p></div>
+          <div class="subject-link"><span class="subject-ico" aria-hidden="true">📖</span><p><strong>Italiano</strong><br/>relazione e chiarezza</p></div>
+          <div class="subject-link"><span class="subject-ico" aria-hidden="true">🌍</span><p><strong>Inglese</strong><br/>terminologia tecnica</p></div>
+          <div class="subject-link"><span class="subject-ico" aria-hidden="true">Φ</span><p><strong>Filosofia</strong><br/>pensiero critico</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMPATTO ============ -->
+  <section class="section section-tint" id="impatto">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Cosa mi ha lasciato</p>
+        <h2 class="section-title">Più di un <span class="grad-text">curriculum</span></h2>
+        <p class="section-lead">Il valore più grande del PCTO non sta nel certificato: sta in come sono cambiato io.</p>
+      </div>
+
+      <div class="split split-reverse">
+        <div class="split-media reveal" data-parallax="-0.04">
+          <div class="glass-card img-frame">
+            <img src="images/crescita.jpg" alt="Illustrazione pastello di una persona che sale scale di libri verso il sole" />
+            <div class="img-caption">«Ogni esperienza è stata un gradino più in alto»</div>
+          </div>
+        </div>
+
+        <div class="split-body">
+          <div class="panel-grid panel-grid--2col">
+            <div class="glass-card panel reveal">
+              <h4>🌱 Crescita personale</h4>
+              <p>Oggi gestisco meglio l'ansia da prestazione, so organizzare il mio tempo e ho più fiducia nel parlare in pubblico. Piccoli progressi, ma visibili ogni giorno.</p>
+            </div>
+            <div class="glass-card panel reveal">
+              <h4>💡 Nuove consapevolezze</h4>
+              <p>Ho capito che <strong>sbagliare fa parte del processo</strong>: nel laboratorio di robotica l'errore non era un voto da evitare, ma un dato da analizzare.</p>
+            </div>
+            <div class="glass-card panel reveal">
+              <h4>🎯 Impatto sul futuro</h4>
+              <p>L'esperienza in azienda e la robotica hanno orientato la mia scelta universitaria verso l'ingegneria informatica. Ora so perché: voglio costruire strumenti utili alle persone.</p>
+            </div>
+            <div class="glass-card panel reveal">
+              <h4>🗣 Riflessione critica</h4>
+              <p>Il PCTO non è "tempo perso" né solo "punti in più": è un ponte tra teoria e pratica. Il suo limite è la durata breve: sarebbe più efficace se distribuito meglio lungo tutto il triennio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Citazione -->
+      <figure class="quote reveal">
+        <blockquote>
+          «L'istruzione non è riempire un secchio, ma accendere un fuoco.»
+        </blockquote>
+        <figcaption>— William Butler Yeats (citazione che ho fatto mia)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ INTERDISCIPLINARE ============ -->
+  <section class="section" id="interdisciplinare">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Collegamenti interdisciplinari</p>
+        <h2 class="section-title">Il PCTO e le <span class="grad-text">materie di studio</span></h2>
+        <p class="section-lead">Le esperienze non erano "fuori dalla scuola": erano la scuola che si apriva al mondo.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="glass-card subject-card reveal">
+          <span class="subject-ico big" aria-hidden="true">∑</span>
+          <h3>Matematica</h3>
+          <p>La statistica descrittiva usata in azienda (medie, percentuali, grafici) e gli algoritmi alla base dei programmi scritti in Python.</p>
+          <span class="ref-tag">Riferimento: statistica, algoritmi</span>
+        </article>
+
+        <article class="glass-card subject-card reveal">
+          <span class="subject-ico big" aria-hidden="true">⚛</span>
+          <h3>Fisica</h3>
+          <p>I sensori a ultrasuoni del robot misurano distanze con un principio fisico preciso; calibrazione ed errori di misura sono fisica applicata.</p>
+          <span class="ref-tag">Riferimento: onde, misura ed errori</span>
+        </article>
+
+        <article class="glass-card subject-card reveal">
+          <span class="subject-ico big" aria-hidden="true">⌨</span>
+          <h3>Informatica</h3>
+          <p>Il pensiero computazionale: scomporre un problema, scrivere istruzioni precise, cercare l'errore con metodo. Il debug è una forma di rigore logico.</p>
+          <span class="ref-tag">Riferimento: programmazione, debugging</span>
+        </article>
+
+        <article class="glass-card subject-card reveal">
+          <span class="subject-ico big" aria-hidden="true">Φ</span>
+          <h3>Filosofia</h3>
+          <p>Il sapere che nasce dalla pratica richiama Aristotele e la sua <em>phronesis</em>; il "learning by doing" di John Dewey teorizza proprio ciò che ho vissuto.</p>
+          <span class="ref-tag">Riferimento: Aristotele, J. Dewey</span>
+        </article>
+
+        <article class="glass-card subject-card reveal">
+          <span class="subject-ico big" aria-hidden="true">🌍</span>
+          <h3>Inglese</h3>
+          <p>Manuali e documentazione tecnica erano in inglese: ho ampliato il vocabolario tecnico e scoperto che la lingua si impara davvero usandola.</p>
+          <span class="ref-tag">Riferimento: English for Technology</span>
+        </article>
+
+        <article class="glass-card subject-card reveal">
+          <span class="subject-ico big" aria-hidden="true">📖</span>
+          <h3>Italiano</h3>
+          <p>Scrivere la relazione finale, spiegare il progetto all'open day, raccontare i dati in azienda: la chiarezza espositiva è la stessa che studio in classe.</p>
+          <span class="ref-tag">Riferimento: testo argomentativo</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONCLUSIONE ============ -->
+  <section class="section section-tint" id="conclusione">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Conclusione</p>
+        <h2 class="section-title">Un bilancio, <span class="grad-text">non un addio</span></h2>
+        <p class="section-lead">Il PCTO finisce con la maturità, ma le competenze che mi ha dato restano il punto di partenza del mio futuro.</p>
+      </div>
+
+      <div class="conclusion-grid">
+        <div class="glass-card panel reveal">
+          <h3>📋 Bilancio finale</h3>
+          <p>
+            Guardando indietro, il bilancio è decisamente positivo. Ogni esperienza ha risposto a una
+            mia aspettativa iniziale: ho visto un ambiente di lavoro reale, ho imparato strumenti concreti,
+            ho superato la timidezza e ho chiarito la mia idea di futuro. Il PCTO mi ha insegnato che
+            <strong>competenza significa saper fare, non solo sapere</strong>.
+          </p>
+          <p>
+            Il percorso ha anche mostrato i suoi limiti — la frammentazione delle attività, la durata
+            talvolta breve — ma proprio questa consapevolezza critica è il segno che l'esperienza mi ha
+            formato come studente e come persona.
+          </p>
+        </div>
+
+        <div class="glass-card panel reveal">
+          <h3>⭐ Valutazione complessiva</h3>
+          <div class="rate">
+            <div class="rate-row"><span>Organizzazione delle attività</span><span class="rate-val">8/10</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="80" style="--bar:#8f7bf7"></span></div>
+          </div>
+          <div class="rate">
+            <div class="rate-row"><span>Utilità per il mio futuro</span><span class="rate-val">9/10</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="90" style="--bar:#6fc7b0"></span></div>
+          </div>
+          <div class="rate">
+            <div class="rate-row"><span>Crescita personale</span><span class="rate-val">10/10</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="100" style="--bar:#f28fb0"></span></div>
+          </div>
+          <div class="rate">
+            <div class="rate-row"><span>Coinvolgimento e motivazione</span><span class="rate-val">9/10</span></div>
+            <div class="skill-bar"><span class="skill-fill" data-width="90" style="--bar:#6f9df5"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card panel thanks reveal">
+        <h3>💜 Ringraziamenti</h3>
+        <p>
+          Alla scuola e ai docenti che hanno reso possibile questo percorso; ai tutor aziendali che mi
+          hanno accolto con pazienza; ai compagni con cui ho condiviso laboratori e soddisfazioni; e alla
+          mia famiglia, che mi ha sostenuto in ogni scelta.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span class="brand-dot" aria-hidden="true"></span> PCTO · il mio percorso</p>
+      <p class="footer-note">
+        Elaborato di maturità — Liceo Scientifico · A.S. 2025/26<br/>
+        Realizzato con HTML, CSS e JavaScript · <!-- TODO: inserisci il tuo nome -->
+      </p>
+      <p class="footer-year">«Oltre il banco, verso il futuro»</p>
+    </div>
+  </footer>
+
+  <!-- Torna su -->
+  <button class="to-top" id="toTop" aria-label="Torna all'inizio della pagina">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
